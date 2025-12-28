@@ -1,8 +1,83 @@
 Target,Status,TLS Version,Cipher Suite,Quantum Risk,Notes,Scan Time
-www.ui.ac.id,Success,TLSv1.3,TLS_CHACHA20_POLY1305_SHA256,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 22:34:34
-www.itb.ac.id,Success,TLSv1.3,TLS_AES_256_GCM_SHA384,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 22:34:37
-www.telkom.co.id,Success,TLSv1.3,TLS_AES_256_GCM_SHA384,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 22:34:37
-www.bri.co.id,Success,TLSv1.3,TLS_AES_128_GCM_SHA256,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 22:34:39
-www.gojek.com,Success,TLSv1.2,ECDHE-RSA-AES256-GCM-SHA384,HIGH (Quantum Vulnerable),Menggunakan Kriptografi Klasik (RSA/ECC). Tidak aman terhadap Komputer Kuantum.,2025-12-28 22:34:41
-www.google.com,Success,TLSv1.3,TLS_AES_256_GCM_SHA384,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 22:34:41
-expired.badssl.com,Failed,-,-,ERROR,[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:997),2025-12-28 22:34:43
+www.ui.ac.id,Success,TLSv1.3,TLS_CHACHA20_POLY1305_SHA256,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:41:56
+www.itb.ac.id,Success,TLSv1.3,TLS_AES_256_GCM_SHA384,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:41:57
+www.ugm.ac.id,Failed,-,-,ERROR,[WinError 10061] No connection could be made because the target machine actively refused it,2025-12-28 23:41:59
+www.ipb.ac.id,Success,TLSv1.3,TLS_AES_256_GCM_SHA384,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:42:06
+www.its.ac.id,Success,TLSv1.3,TLS_AES_256_GCM_SHA384,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:42:09
+www.unpad.ac.id,Success,TLSv1.3,TLS_AES_256_GCM_SHA384,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:42:11
+www.undip.ac.id,Success,TLSv1.2,ECDHE-RSA-AES256-GCM-SHA384,HIGH (Quantum Vulnerable),Menggunakan Kriptografi Klasik (RSA/ECC). Tidak aman terhadap Komputer Kuantum.,2025-12-28 23:42:12
+www.unair.ac.id,Success,TLSv1.3,TLS_AES_128_GCM_SHA256,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:42:12
+www.unhas.ac.id,Success,TLSv1.2,ECDHE-RSA-AES256-GCM-SHA384,HIGH (Quantum Vulnerable),Menggunakan Kriptografi Klasik (RSA/ECC). Tidak aman terhadap Komputer Kuantum.,2025-12-28 23:42:13
+www.ub.ac.id,Success,TLSv1.3,TLS_AES_256_GCM_SHA384,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:42:14
+www.unej.ac.id,Failed,-,-,ERROR,timed out,2025-12-28 23:42:19
+www.unand.ac.id,Success,TLSv1.2,ECDHE-RSA-AES256-GCM-SHA384,HIGH (Quantum Vulnerable),Menggunakan Kriptografi Klasik (RSA/ECC). Tidak aman terhadap Komputer Kuantum.,2025-12-28 23:42:20
+www.unj.ac.id,Failed,-,-,ERROR,[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self signed certificate in certificate chain (_ssl.c:997),2025-12-28 23:42:21
+www.uny.ac.id,Success,TLSv1.3,TLS_AES_256_GCM_SHA384,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:42:22
+www.unesa.ac.id,Success,TLSv1.3,TLS_AES_256_GCM_SHA384,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:42:23
+www.unimed.ac.id,Failed,-,-,ERROR,[Errno 11001] getaddrinfo failed,2025-12-28 23:42:24
+www.unnes.ac.id,Success,TLSv1.3,TLS_AES_256_GCM_SHA384,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:42:26
+www.uns.ac.id,Success,TLSv1.2,ECDHE-RSA-AES256-SHA384,HIGH (Quantum Vulnerable),Menggunakan Kriptografi Klasik (RSA/ECC). Tidak aman terhadap Komputer Kuantum.,2025-12-28 23:42:27
+www.unsoed.ac.id,Failed,-,-,ERROR,[Errno 11001] getaddrinfo failed,2025-12-28 23:42:27
+www.unm.ac.id,Success,TLSv1.3,TLS_AES_256_GCM_SHA384,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:42:32
+www.unp.ac.id,Failed,-,-,ERROR,[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:997),2025-12-28 23:42:33
+www.undiksha.ac.id,Success,TLSv1.3,TLS_AES_256_GCM_SHA384,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:42:35
+www.unila.ac.id,Success,TLSv1.3,TLS_AES_256_GCM_SHA384,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:42:35
+www.unsyiah.ac.id,Failed,-,-,ERROR,[Errno 11001] getaddrinfo failed,2025-12-28 23:42:36
+www.unimal.ac.id,Success,TLSv1.3,TLS_AES_256_GCM_SHA384,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:42:36
+www.unpatti.ac.id,Success,TLSv1.3,TLS_AES_256_GCM_SHA384,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:42:37
+www.unmus.ac.id,Failed,-,-,ERROR,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:997),2025-12-28 23:42:39
+www.unpak.ac.id,Success,TLSv1.3,TLS_AES_256_GCM_SHA384,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:42:41
+www.unpar.ac.id,Success,TLSv1.3,TLS_CHACHA20_POLY1305_SHA256,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:42:43
+www.unikom.ac.id,Success,TLSv1.3,TLS_AES_128_GCM_SHA256,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:42:45
+www.unpas.ac.id,Success,TLSv1.3,TLS_AES_256_GCM_SHA384,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:42:45
+www.telkomuniversity.ac.id,Success,TLSv1.3,TLS_AES_256_GCM_SHA384,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:42:46
+www.upi.edu,Success,TLSv1.3,TLS_AES_256_GCM_SHA384,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:42:47
+www.ums.ac.id,Success,TLSv1.3,TLS_AES_256_GCM_SHA384,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:42:47
+www.umy.ac.id,Success,TLSv1.3,TLS_AES_256_GCM_SHA384,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:42:49
+www.uad.ac.id,Success,TLSv1.2,ECDHE-RSA-AES256-GCM-SHA384,HIGH (Quantum Vulnerable),Menggunakan Kriptografi Klasik (RSA/ECC). Tidak aman terhadap Komputer Kuantum.,2025-12-28 23:42:51
+www.uii.ac.id,Success,TLSv1.3,TLS_AES_256_GCM_SHA384,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:42:52
+www.usu.ac.id,Success,TLSv1.3,TLS_AES_256_GCM_SHA384,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:42:52
+www.unri.ac.id,Success,TLSv1.3,TLS_AES_256_GCM_SHA384,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:42:55
+www.uin-suka.ac.id,Success,TLSv1.2,ECDHE-RSA-AES128-GCM-SHA256,HIGH (Quantum Vulnerable),Menggunakan Kriptografi Klasik (RSA/ECC). Tidak aman terhadap Komputer Kuantum.,2025-12-28 23:42:57
+www.uinjkt.ac.id,Success,TLSv1.2,ECDHE-RSA-AES256-GCM-SHA384,HIGH (Quantum Vulnerable),Menggunakan Kriptografi Klasik (RSA/ECC). Tidak aman terhadap Komputer Kuantum.,2025-12-28 23:42:59
+www.uinsby.ac.id,Failed,-,-,ERROR,[Errno 11001] getaddrinfo failed,2025-12-28 23:43:00
+www.uin-malang.ac.id,Success,TLSv1.3,TLS_AES_128_GCM_SHA256,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:43:01
+www.uin-alauddin.ac.id,Success,TLSv1.2,ECDHE-RSA-AES256-GCM-SHA384,HIGH (Quantum Vulnerable),Menggunakan Kriptografi Klasik (RSA/ECC). Tidak aman terhadap Komputer Kuantum.,2025-12-28 23:43:02
+www.uph.edu,Success,TLSv1.3,TLS_AES_256_GCM_SHA384,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:43:03
+www.mercubuana.ac.id,Success,TLSv1.3,TLS_AES_256_GCM_SHA384,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:43:05
+www.binus.ac.id,Success,TLSv1.3,TLS_AES_256_GCM_SHA384,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:43:06
+www.trisakti.ac.id,Failed,-,-,ERROR,[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:997),2025-12-28 23:43:06
+www.atmajaya.ac.id,Success,TLSv1.2,ECDHE-RSA-AES256-GCM-SHA384,HIGH (Quantum Vulnerable),Menggunakan Kriptografi Klasik (RSA/ECC). Tidak aman terhadap Komputer Kuantum.,2025-12-28 23:43:07
+www.gunadarma.ac.id,Success,TLSv1.3,TLS_AES_256_GCM_SHA384,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:43:08
+www.esaunggul.ac.id,Success,TLSv1.3,TLS_AES_256_GCM_SHA384,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:43:09
+www.itats.ac.id,Success,TLSv1.3,TLS_AES_256_GCM_SHA384,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:43:11
+www.pens.ac.id,Failed,-,-,ERROR,_ssl.c:980: The handshake operation timed out,2025-12-28 23:43:16
+www.pnj.ac.id,Success,TLSv1.3,TLS_AES_256_GCM_SHA384,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:43:17
+www.polinema.ac.id,Failed,-,-,ERROR,[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:997),2025-12-28 23:43:17
+www.polban.ac.id,Success,TLSv1.3,TLS_AES_256_GCM_SHA384,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:43:19
+www.polines.ac.id,Success,TLSv1.3,TLS_AES_256_GCM_SHA384,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:43:19
+www.telkom.co.id,Success,TLSv1.3,TLS_AES_256_GCM_SHA384,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:43:20
+www.pln.co.id,Success,TLSv1.3,TLS_AES_128_GCM_SHA256,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:43:21
+www.pertamina.com,Success,TLSv1.3,TLS_AES_256_GCM_SHA384,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:43:22
+www.bri.co.id,Success,TLSv1.3,TLS_AES_128_GCM_SHA256,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:43:22
+www.bankmandiri.co.id,Success,TLSv1.3,TLS_AES_256_GCM_SHA384,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:43:23
+www.bni.co.id,Success,TLSv1.3,TLS_AES_128_GCM_SHA256,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:43:25
+www.btn.co.id,Success,TLSv1.3,TLS_AES_128_GCM_SHA256,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:43:26
+www.bulog.co.id,Success,TLSv1.2,ECDHE-RSA-AES128-GCM-SHA256,HIGH (Quantum Vulnerable),Menggunakan Kriptografi Klasik (RSA/ECC). Tidak aman terhadap Komputer Kuantum.,2025-12-28 23:43:27
+www.taspen.co.id,Success,TLSv1.3,TLS_AES_256_GCM_SHA384,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:43:28
+www.asabri.co.id,Success,TLSv1.2,ECDHE-RSA-AES128-GCM-SHA256,HIGH (Quantum Vulnerable),Menggunakan Kriptografi Klasik (RSA/ECC). Tidak aman terhadap Komputer Kuantum.,2025-12-28 23:43:29
+www.jasamarga.com,Success,TLSv1.3,TLS_AES_128_GCM_SHA256,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:43:30
+www.wika.co.id,Success,TLSv1.2,ECDHE-RSA-AES128-GCM-SHA256,HIGH (Quantum Vulnerable),Menggunakan Kriptografi Klasik (RSA/ECC). Tidak aman terhadap Komputer Kuantum.,2025-12-28 23:43:30
+www.waskita.co.id,Success,TLSv1.2,ECDHE-RSA-AES256-GCM-SHA384,HIGH (Quantum Vulnerable),Menggunakan Kriptografi Klasik (RSA/ECC). Tidak aman terhadap Komputer Kuantum.,2025-12-28 23:43:31
+www.ptpp.co.id,Success,TLSv1.3,TLS_AES_256_GCM_SHA384,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:43:32
+www.adhi.co.id,Success,TLSv1.2,ECDHE-RSA-AES256-GCM-SHA384,HIGH (Quantum Vulnerable),Menggunakan Kriptografi Klasik (RSA/ECC). Tidak aman terhadap Komputer Kuantum.,2025-12-28 23:43:32
+www.brantas-abipraya.co.id,Success,TLSv1.3,TLS_AES_128_GCM_SHA256,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:43:33
+www.sig.id,Success,TLSv1.3,TLS_AES_128_GCM_SHA256,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:43:35
+www.perumnas.co.id,Success,TLSv1.3,TLS_AES_256_GCM_SHA384,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:43:36
+www.perhutani.co.id,Success,TLSv1.3,TLS_AES_256_GCM_SHA384,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:43:37
+www.mind.id,Success,TLSv1.3,TLS_AES_256_GCM_SHA384,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:43:38
+www.inka.co.id,Success,TLSv1.2,ECDHE-RSA-AES128-GCM-SHA256,HIGH (Quantum Vulnerable),Menggunakan Kriptografi Klasik (RSA/ECC). Tidak aman terhadap Komputer Kuantum.,2025-12-28 23:43:38
+www.posindonesia.co.id,Success,TLSv1.3,TLS_AES_256_GCM_SHA384,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:43:39
+www.pelni.co.id,Success,TLSv1.3,TLS_AES_256_GCM_SHA384,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:43:42
+www.asdp.id,Success,TLSv1.3,TLS_AES_256_GCM_SHA384,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:43:42
+www.biofarma.co.id,Success,TLSv1.3,TLS_AES_256_GCM_SHA384,LOW (Potentially Safe),Algoritma tidak teridentifikasi sebagai RSA/ECC standar.,2025-12-28 23:43:44
